@@ -71,26 +71,24 @@ Allí puedes ver exactamente cómo ha quedado.
 Aquí tienes algunas imágenes del resultado:
 
 ![Portada del web](captures/inicio.jpg)  
-*Página principal*
+<img width="1848" height="759" alt="menu" src="https://github.com/user-attachments/assets/18d63b37-a879-4e68-b91b-0b17b17799a4" />
 
 ![Lista de artículos](captures/blog.jpg)  
-*Sección del blog*
+<img width="730" height="677" alt="Entradas" src="https://github.com/user-attachments/assets/598b6298-24f8-4055-a9a2-5f479464a642" />
 
 ![Un artículo abierto](captures/article-exemple.jpg)  
-*Ejemplo de artículo con fotos*
+<img width="741" height="648" alt="entrada dentro" src="https://github.com/user-attachments/assets/57470112-c074-469d-91fa-0daaf7dcd050" />
 
 ![Formulario de contacto](captures/contacte.jpg)  
-*Página para contactar*
+NO HAY
 
 ![El mapa](captures/mapa.jpg)  
-*El mapa que puse*
+<img width="701" height="613" alt="mapa" src="https://github.com/user-attachments/assets/9560db33-e91c-4a15-a1f4-4b8398b5e40a" />
 
 ![Pantalla de usuarios](captures/usuaris.jpg)  
-*Cómo se ven los usuarios desde el panel*
+<img width="725" height="598" alt="lista de usuarios " src="https://github.com/user-attachments/assets/24ff48c4-5f4d-4875-a912-7f105700a45f" />
+
 
 ## Resumen final
 Intenté que la web quedara bonita, fácil de navegar y con contenido 100 % creado por mí.  
 Aprendí muchísimo haciéndola: instalar WordPress, elegir y cambiar temas, poner plugins útiles, gestionar usuarios, hacer formularios, añadir mapas, poner dos idiomas...
-
-¡Espero que te guste el resultado!  
-Si quieres ver algo concreto en directo (como probar los diferentes usuarios o ver cómo funciona Polylang), solo tienes que decírmelo durante la presentación.
