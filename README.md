@@ -90,5 +90,5 @@ NO HAY
 
 
 ## Resumen final
-Intenté que la web quedara bonita, fácil de navegar y con contenido 100 % creado por mí.  
+Intenté que la web quedara decente, fácil de navegar y con contenido 80 % creado por mí.  
 Aprendí muchísimo haciéndola: instalar WordPress, elegir y cambiar temas, poner plugins útiles, gestionar usuarios, hacer formularios, añadir mapas, poner dos idiomas...
