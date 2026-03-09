@@ -12,16 +12,16 @@ Utilicé el entorno IsardVDI del instituto. Seguí los pasos del manual que nos 
 ## 2. ¿Cómo hice el blog?
 Creé **tres artículos** con contenido que yo mismo escribí:
 
-- **Artículo 1:** [pon un título corto, ej. “5 desayunos rápidos y saludables”]  
+- **Artículo 1:** [Futbol]  
   → texto bien organizado con listas, fotos que puse yo y algún enlace.
 
-- **Artículo 2:** [ej. “Cómo organizar la mochila para viajar ligero”]  
+- **Artículo 2:** [Ciclismo]  
   → lo programé para que se publique solo el día [fecha en la que lo programaste].
 
-- **Artículo 3:** [ej. “Los mejores trucos para aprobar exámenes”]  
+- **Artículo 3:** [Tenis]  
   → desactivé los comentarios para que no todo el mundo pueda escribir.
 
-También creé **dos categorías** (por ejemplo: “Recetas” y “Consejos”) y asigné cada artículo a la categoría correspondiente.
+También creé **dos categorías** y asigné cada artículo a la categoría correspondiente.
 
 ## 3. ¿Qué aspecto le di?
 No dejé el tema por defecto. Elegí el tema **CorpNews** porque es ligero y fácil de modificar.
@@ -59,12 +59,6 @@ Hice pruebas con diferentes tipos de usuarios:
 
 Entré con cada cuenta para comprobar qué puede hacer y qué no puede hacer cada uno.
 Basicamente cree uno de cada.
-
-## 8. ¿Dónde se puede ver la web ahora mismo?
-La tengo subida a un hosting gratuito:  
-🌐 **https://[pon tu enlace real aquí]**
-
-Allí puedes ver exactamente cómo ha quedado.
 
 ## Capturas de pantalla
 
